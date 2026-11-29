@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T03:00:04.806290+00:00",
+  "generated_at": "2026-11-29T01:44:07.787092+00:00",
   "events": {
     "KXPOKEMON-26NOVPIKEX": {
       "product": "Pikachu ex",
@@ -7,9 +7,9 @@
         {
           "ticker": "KXPOKEMON-26NOVPIKEX-594.25",
           "strike": 594.25,
-          "yes_price": 0.06,
+          "yes_price": 0.08,
           "no_price": 0.99,
-          "volume": 370.22,
+          "volume": 401.49,
           "open_time": "2026-11-03T03:01:00Z",
           "close_time": "2026-12-01T04:59:00Z"
         }
@@ -21,7 +21,7 @@
         "set": "SV02: Paldea Evolved",
         "variant": "Holofoil",
         "market_prices": [
-          3.29
+          3.12
         ],
         "price_gap": "99%",
         "matched_by": "exact name"
@@ -346,7 +346,7 @@
           }
         ]
       },
-      "kalshi_volume": 370.22,
+      "kalshi_volume": 401.49,
       "sales_volume": {
         "level": "moderate",
         "ratio": 2.018,
@@ -384,7 +384,7 @@
         "set": "ME02: Phantasmal Flames",
         "variant": "Holofoil",
         "market_prices": [
-          1.64
+          1.61
         ],
         "price_gap": "100%",
         "matched_by": "exact name"
@@ -747,7 +747,7 @@
         "set": "Miscellaneous Cards & Products",
         "variant": "Normal",
         "market_prices": [
-          208.76
+          208.83
         ],
         "price_gap": "5%",
         "matched_by": "exact name"
@@ -1110,9 +1110,9 @@
         "set": "ME: Ascended Heroes",
         "variant": "Normal",
         "market_prices": [
-          286.71
+          290.06
         ],
-        "price_gap": "12%",
+        "price_gap": "11%",
         "matched_by": "exact name"
       },
       "sales": {
@@ -1459,9 +1459,9 @@
         {
           "ticker": "KXPOKEMON-26NOVCELULTPR-1206.87",
           "strike": 1206.87,
-          "yes_price": 0.09,
+          "yes_price": 0.08,
           "no_price": 0.97,
-          "volume": 515.46,
+          "volume": 594.97,
           "open_time": "2026-11-03T03:01:00Z",
           "close_time": "2026-12-01T04:59:00Z"
         }
@@ -1798,7 +1798,7 @@
           }
         ]
       },
-      "kalshi_volume": 515.46,
+      "kalshi_volume": 594.97,
       "sales_volume": {
         "level": "low",
         "ratio": 17.942,
@@ -1822,7 +1822,7 @@
         {
           "ticker": "KXPOKEMON-26NOVBLOWATPR-323.29",
           "strike": 323.29,
-          "yes_price": 0.07,
+          "yes_price": 0.06,
           "no_price": 0.99,
           "volume": 425.67,
           "open_time": "2026-11-03T03:01:00Z",
@@ -1836,9 +1836,9 @@
         "set": "SV: Scarlet & Violet 151",
         "variant": "Normal",
         "market_prices": [
-          308.1
+          305.46
         ],
-        "price_gap": "5%",
+        "price_gap": "6%",
         "matched_by": "exact name"
       },
       "sales": {
@@ -2185,9 +2185,9 @@
         {
           "ticker": "KXPOKEMON-26NOV151ULTCO-832.19",
           "strike": 832.19,
-          "yes_price": 0.79,
-          "no_price": 0.71,
-          "volume": 816.13,
+          "yes_price": 0.07,
+          "no_price": 0.98,
+          "volume": 922.48,
           "open_time": "2026-11-03T03:01:00Z",
           "close_time": "2026-12-01T04:59:00Z"
         }
@@ -2199,7 +2199,7 @@
         "set": "SV: Scarlet & Violet 151",
         "variant": "Normal",
         "market_prices": [
-          790.9
+          789.96
         ],
         "price_gap": "5%",
         "matched_by": "exact name"
@@ -2524,7 +2524,7 @@
           }
         ]
       },
-      "kalshi_volume": 816.13,
+      "kalshi_volume": 922.48,
       "sales_volume": {
         "level": "moderate",
         "ratio": 79.166,
@@ -2562,9 +2562,9 @@
         "set": "SV: Scarlet & Violet 151",
         "variant": "Holofoil",
         "market_prices": [
-          278.32
+          281.26
         ],
-        "price_gap": "7%",
+        "price_gap": "6%",
         "matched_by": "closest price"
       },
       "sales": {
@@ -2925,9 +2925,9 @@
         "set": "ME: Mega Evolution Promo",
         "variant": "Holofoil",
         "market_prices": [
-          22.58
+          22.99
         ],
-        "price_gap": "12%",
+        "price_gap": "10%",
         "matched_by": "closest price"
       },
       "sales": {
@@ -3288,9 +3288,9 @@
         "set": "First Partner Collection 2026",
         "variant": "Normal",
         "market_prices": [
-          49.84
+          50.3
         ],
-        "price_gap": "15%",
+        "price_gap": "14%",
         "matched_by": "exact name"
       },
       "sales": {
@@ -3637,9 +3637,9 @@
         {
           "ticker": "KXPOKEMON-26NOVASCHEREL-124.75",
           "strike": 124.75,
-          "yes_price": 0.5,
-          "no_price": 0.58,
-          "volume": 1563.64,
+          "yes_price": 0.71,
+          "no_price": 0.34,
+          "volume": 1779.27,
           "open_time": "2026-11-03T03:01:00Z",
           "close_time": "2026-12-01T04:59:00Z"
         }
@@ -3651,9 +3651,9 @@
         "set": "ME: Ascended Heroes",
         "variant": "Normal",
         "market_prices": [
-          126.66
+          129.01
         ],
-        "price_gap": "2%",
+        "price_gap": "3%",
         "matched_by": "exact name"
       },
       "sales": {
@@ -3976,7 +3976,7 @@
           }
         ]
       },
-      "kalshi_volume": 1563.64,
+      "kalshi_volume": 1779.27,
       "sales_volume": {
         "level": "high",
         "ratio": 52.517,
@@ -4000,9 +4000,9 @@
         {
           "ticker": "KXPOKEMON-26NOVPERORDBO-173.16",
           "strike": 173.16,
-          "yes_price": 0.61,
-          "no_price": 0.46,
-          "volume": 692.18,
+          "yes_price": 0.28,
+          "no_price": 0.82,
+          "volume": 1059.21,
           "open_time": "2026-11-03T03:01:00Z",
           "close_time": "2026-12-01T04:59:00Z"
         }
@@ -4014,7 +4014,7 @@
         "set": "ME03: Perfect Order",
         "variant": "Normal",
         "market_prices": [
-          169.7
+          170.56
         ],
         "price_gap": "2%",
         "matched_by": "exact name"
@@ -4339,7 +4339,7 @@
           }
         ]
       },
-      "kalshi_volume": 692.18,
+      "kalshi_volume": 1059.21,
       "sales_volume": {
         "level": "high",
         "ratio": 458.33,
@@ -4377,9 +4377,9 @@
         "set": "ME03: Perfect Order",
         "variant": "Normal",
         "market_prices": [
-          100.19
+          102.12
         ],
-        "price_gap": "17%",
+        "price_gap": "16%",
         "matched_by": "exact name"
       },
       "sales": {
@@ -4726,9 +4726,9 @@
         {
           "ticker": "KXPOKEMON-26NOVGENCOSHO-171.26",
           "strike": 171.26,
-          "yes_price": 0.11,
-          "no_price": 0.95,
-          "volume": 362.94,
+          "yes_price": 0.08,
+          "no_price": 0.98,
+          "volume": 462.94,
           "open_time": "2026-11-03T03:01:00Z",
           "close_time": "2026-12-01T04:59:00Z"
         }
@@ -4740,7 +4740,7 @@
         "set": "Miscellaneous Cards & Products",
         "variant": "Holofoil",
         "market_prices": [
-          165.07
+          164.67
         ],
         "price_gap": "4%",
         "matched_by": "exact name"
@@ -5065,7 +5065,7 @@
           }
         ]
       },
-      "kalshi_volume": 362.94,
+      "kalshi_volume": 462.94,
       "sales_volume": {
         "level": "low",
         "ratio": 1.531,
@@ -5453,9 +5453,9 @@
         {
           "ticker": "KXPOKEMON-26NOVBUL-17.79",
           "strike": 17.79,
-          "yes_price": 0.42,
-          "no_price": 0.68,
-          "volume": 619.61,
+          "yes_price": 0.78,
+          "no_price": 0.49,
+          "volume": 1019.61,
           "open_time": "2026-11-03T03:01:00Z",
           "close_time": "2026-12-01T04:59:00Z"
         }
@@ -5467,10 +5467,10 @@
         "set": "Dark Explorers",
         "variant": "Reverse Holofoil",
         "market_prices": [
-          8.5,
+          8.44,
           33.82
         ],
-        "price_gap": "52%",
+        "price_gap": "53%",
         "matched_by": "closest price"
       },
       "sales": {
@@ -5793,7 +5793,7 @@
           }
         ]
       },
-      "kalshi_volume": 619.61,
+      "kalshi_volume": 1019.61,
       "sales_volume": {
         "level": "low",
         "ratio": 0.016,
@@ -5831,7 +5831,7 @@
         "set": "SV: Paldean Fates",
         "variant": "Holofoil",
         "market_prices": [
-          33.28
+          33.06
         ],
         "price_gap": "24%",
         "matched_by": "closest price"
@@ -6180,9 +6180,9 @@
         {
           "ticker": "KXPOKEMON-26NOVPIKEX109-103.56",
           "strike": 103.56,
-          "yes_price": 0.11,
-          "no_price": 0.99,
-          "volume": 109.94,
+          "yes_price": 0.12,
+          "no_price": 0.98,
+          "volume": 135.61,
           "open_time": "2026-11-03T03:01:00Z",
           "close_time": "2026-12-01T04:59:00Z"
         }
@@ -6194,9 +6194,9 @@
         "set": "ME: Mega Evolution Promo",
         "variant": "Holofoil",
         "market_prices": [
-          26.06
+          23.74
         ],
-        "price_gap": "75%",
+        "price_gap": "77%",
         "matched_by": "exact name"
       },
       "sales": {
@@ -6519,7 +6519,7 @@
           }
         ]
       },
-      "kalshi_volume": 109.94,
+      "kalshi_volume": 135.61,
       "sales_volume": {
         "level": "high",
         "ratio": 370.606,
@@ -7283,9 +7283,9 @@
         "set": "ME: 30th Celebration",
         "variant": "Holofoil",
         "market_prices": [
-          65.99
+          71.52
         ],
-        "price_gap": "45%",
+        "price_gap": "57%",
         "matched_by": "closest price"
       },
       "sales": {
@@ -7646,9 +7646,9 @@
         "set": "ME: 30th Celebration",
         "variant": "Holofoil",
         "market_prices": [
-          3391.24
+          3342.04
         ],
-        "price_gap": "4%",
+        "price_gap": "5%",
         "matched_by": "closest price"
       },
       "sales": {
@@ -7995,8 +7995,8 @@
         {
           "ticker": "KXPOKEMON-26NOVMEW8FE-4678.5",
           "strike": 4678.5,
-          "yes_price": 0.12,
-          "no_price": 0.98,
+          "yes_price": 0.09,
+          "no_price": 0.99,
           "volume": 40.23,
           "open_time": "2026-11-03T03:01:00Z",
           "close_time": "2026-12-01T04:59:00Z"
@@ -8009,9 +8009,9 @@
         "set": "ME: 30th Celebration",
         "variant": "Holofoil",
         "market_prices": [
-          3391.24
+          3342.04
         ],
-        "price_gap": "4%",
+        "price_gap": "5%",
         "matched_by": "closest price"
       },
       "sales": {
@@ -8358,9 +8358,9 @@
         {
           "ticker": "KXPOKEMON-26NOVMEW785-4152.8",
           "strike": 4152.8,
-          "yes_price": 0.79,
-          "no_price": 0.24,
-          "volume": 1386.71,
+          "yes_price": 0.63,
+          "no_price": 0.75,
+          "volume": 1844.99,
           "open_time": "2026-11-03T03:01:00Z",
           "close_time": "2026-12-01T04:59:00Z"
         }
@@ -8372,9 +8372,9 @@
         "set": "ME: 30th Celebration",
         "variant": "Holofoil",
         "market_prices": [
-          3391.24
+          3342.04
         ],
-        "price_gap": "4%",
+        "price_gap": "5%",
         "matched_by": "closest price"
       },
       "sales": {
@@ -8697,7 +8697,7 @@
           }
         ]
       },
-      "kalshi_volume": 1386.71,
+      "kalshi_volume": 1844.99,
       "sales_volume": {
         "level": "low",
         "ratio": 9.235,
@@ -8721,9 +8721,9 @@
         {
           "ticker": "KXPOKEMON-26NOV30TCELPO-274.94",
           "strike": 274.94,
-          "yes_price": 0.02,
-          "no_price": 1.0,
-          "volume": 1022.55,
+          "yes_price": 0.07,
+          "no_price": 0.99,
+          "volume": 1139.37,
           "open_time": "2026-11-03T03:01:00Z",
           "close_time": "2026-12-01T04:59:00Z"
         }
@@ -8735,9 +8735,9 @@
         "set": "ME: 30th Celebration",
         "variant": "Normal",
         "market_prices": [
-          243.8
+          248.0
         ],
-        "price_gap": "11%",
+        "price_gap": "10%",
         "matched_by": "exact name"
       },
       "sales": {
@@ -9060,7 +9060,7 @@
           }
         ]
       },
-      "kalshi_volume": 1022.55,
+      "kalshi_volume": 1139.37,
       "sales_volume": {
         "level": "high",
         "ratio": 51.968,

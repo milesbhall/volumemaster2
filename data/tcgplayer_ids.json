@@ -6,9 +6,9 @@
     "tcgplayer_name": "Ascended Heroes Pokemon Center Elite Trainer Box (Exclusive)",
     "set": "ME: Ascended Heroes",
     "tcgplayer_market_prices": [
-      286.71
+      290.06
     ],
-    "price_gap": "12%",
+    "price_gap": "11%",
     "variant": "Normal"
   },
   "Celebrations Ultra Premium Collection": {
@@ -30,9 +30,9 @@
     "tcgplayer_name": "Blooming Waters Premium Collection",
     "set": "SV: Scarlet & Violet 151",
     "tcgplayer_market_prices": [
-      308.1
+      305.46
     ],
-    "price_gap": "5%",
+    "price_gap": "6%",
     "variant": "Normal"
   },
   "151 Ultra-Premium Collection": {
@@ -42,7 +42,7 @@
     "tcgplayer_name": "151 Ultra-Premium Collection",
     "set": "SV: Scarlet & Violet 151",
     "tcgplayer_market_prices": [
-      790.9
+      789.96
     ],
     "price_gap": "5%",
     "variant": "Normal"
@@ -54,9 +54,9 @@
     "tcgplayer_name": "Charizard ex - 199/165",
     "set": "SV: Scarlet & Violet 151",
     "tcgplayer_market_prices": [
-      278.32
+      281.26
     ],
-    "price_gap": "7%",
+    "price_gap": "6%",
     "other_candidates": [
       {
         "product_id": 91238,
@@ -131,9 +131,9 @@
     "tcgplayer_name": "Mega Charizard X ex - 023",
     "set": "ME: Mega Evolution Promo",
     "tcgplayer_market_prices": [
-      22.58
+      22.99
     ],
-    "price_gap": "12%",
+    "price_gap": "10%",
     "other_candidates": [
       {
         "product_id": 662183,
@@ -199,9 +199,9 @@
     "tcgplayer_name": "First Partner Illustration Collection (Series 1)",
     "set": "First Partner Collection 2026",
     "tcgplayer_market_prices": [
-      49.84
+      50.3
     ],
-    "price_gap": "15%",
+    "price_gap": "14%",
     "variant": "Normal"
   },
   "Ascended Heroes Elite Trainer Box": {
@@ -211,9 +211,9 @@
     "tcgplayer_name": "Ascended Heroes Elite Trainer Box",
     "set": "ME: Ascended Heroes",
     "tcgplayer_market_prices": [
-      126.66
+      129.01
     ],
-    "price_gap": "2%",
+    "price_gap": "3%",
     "variant": "Normal"
   },
   "Perfect Order Booster Box": {
@@ -223,7 +223,7 @@
     "tcgplayer_name": "Perfect Order Booster Box",
     "set": "ME03: Perfect Order",
     "tcgplayer_market_prices": [
-      169.7
+      170.56
     ],
     "price_gap": "2%",
     "variant": "Normal"
@@ -235,9 +235,9 @@
     "tcgplayer_name": "Perfect Order Pokemon Center Elite Trainer Box",
     "set": "ME03: Perfect Order",
     "tcgplayer_market_prices": [
-      100.19
+      102.12
     ],
-    "price_gap": "17%",
+    "price_gap": "16%",
     "variant": "Normal"
   },
   "Gengar (Cosmos Holo) (EB Games Exclusive)": {
@@ -247,7 +247,7 @@
     "tcgplayer_name": "Gengar (Cosmos Holo) (EB Games Exclusive)",
     "set": "Miscellaneous Cards & Products",
     "tcgplayer_market_prices": [
-      165.07
+      164.67
     ],
     "price_gap": "4%",
     "variant": "Holofoil"
@@ -340,10 +340,10 @@
     "tcgplayer_name": "Bulbasaur",
     "set": "Dark Explorers",
     "tcgplayer_market_prices": [
-      8.5,
+      8.44,
       33.82
     ],
-    "price_gap": "52%",
+    "price_gap": "53%",
     "other_candidates": [
       {
         "product_id": 84028,
@@ -420,7 +420,7 @@
     "tcgplayer_name": "Charmander - 109/091",
     "set": "SV: Paldean Fates",
     "tcgplayer_market_prices": [
-      33.28
+      33.06
     ],
     "price_gap": "24%",
     "other_candidates": [
@@ -500,9 +500,9 @@
     "tcgplayer_name": "Pikachu ex - 109 (30th Celebration)",
     "set": "ME: Mega Evolution Promo",
     "tcgplayer_market_prices": [
-      26.06
+      23.74
     ],
-    "price_gap": "75%"
+    "price_gap": "77%"
   },
   "Mew ex": {
     "product_id": 717605,
@@ -598,9 +598,9 @@
     "tcgplayer_name": "Mew ex - 152/128",
     "set": "ME: 30th Celebration",
     "tcgplayer_market_prices": [
-      65.99
+      71.52
     ],
-    "price_gap": "45%"
+    "price_gap": "57%"
   },
   "Charizard": {
     "product_id": 527938,
@@ -752,9 +752,9 @@
     "tcgplayer_name": "30th Celebration Pokemon Center Elite Trainer Box",
     "set": "ME: 30th Celebration",
     "tcgplayer_market_prices": [
-      243.8
+      248.0
     ],
-    "price_gap": "11%"
+    "price_gap": "10%"
   },
   "Pikachu ex": {
     "product_id": 497474,
@@ -764,7 +764,7 @@
     "tcgplayer_name": "Pikachu ex",
     "set": "SV02: Paldea Evolved",
     "tcgplayer_market_prices": [
-      3.29
+      3.12
     ],
     "price_gap": "99%"
   },
@@ -776,7 +776,7 @@
     "tcgplayer_name": "Mega Gengar ex",
     "set": "ME02: Phantasmal Flames",
     "tcgplayer_market_prices": [
-      1.64
+      1.61
     ],
     "price_gap": "100%"
   },
@@ -788,7 +788,7 @@
     "tcgplayer_name": "Mega Charizard X ex Ultra Premium Collection",
     "set": "Miscellaneous Cards & Products",
     "tcgplayer_market_prices": [
-      208.76
+      208.83
     ],
     "price_gap": "5%"
   },
@@ -988,8 +988,8 @@
     "tcgplayer_name": "Mew - G/RGB",
     "set": "ME: 30th Celebration",
     "tcgplayer_market_prices": [
-      3391.24
+      3342.04
     ],
-    "price_gap": "4%"
+    "price_gap": "5%"
   }
 }
