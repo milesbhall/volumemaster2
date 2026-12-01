@@ -5,12 +5,12 @@
     "product": "Pikachu ex",
     "strike": 594.25,
     "title": "Will Ungraded Price of the Pikachu ex on Collectr be above $594.25 on Nov 30, 2026?",
-    "status": "active",
-    "volume": 408.41,
+    "status": "finalized",
+    "volume": 440.68,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 0.08,
-    "no_price": 0.99
+    "yes_price": 0.0,
+    "no_price": 1.0
   },
   {
     "ticker": "KXPOKEMON-26NOVMEGGENEX-710.52",
@@ -18,12 +18,12 @@
     "product": "Mega Gengar ex",
     "strike": 710.52,
     "title": "Will Ungraded Price of the Mega Gengar ex on Collectr be above $710.52 on Nov 30, 2026?",
-    "status": "active",
-    "volume": 438.32,
+    "status": "finalized",
+    "volume": 538.32,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 0.12,
-    "no_price": 0.98
+    "yes_price": 0.0,
+    "no_price": 1.0
   },
   {
     "ticker": "KXPOKEMON-26NOVMEGCHAXEC41-219.53",
@@ -31,11 +31,11 @@
     "product": "Mega Charizard X ex Ultra Premium Collection",
     "strike": 219.53,
     "title": "Will Ungraded Price of the Mega Charizard X ex Ultra Premium Collection on Collectr be above $219.53 on Nov 30, 2026?",
-    "status": "active",
+    "status": "finalized",
     "volume": 118.75,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 0.05,
+    "yes_price": 0.0,
     "no_price": 1.0
   },
   {
@@ -44,11 +44,11 @@
     "product": "Ascended Heroes Pokemon Center Elite Trainer Box (Exclusive)",
     "strike": 325.5,
     "title": "Will Ungraded Price of the Ascended Heroes Pokemon Center Elite Trainer Box (Exclusive) on Collectr be above $325.5 on Nov 30, 2026?",
-    "status": "active",
+    "status": "finalized",
     "volume": 495.7,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 0.06,
+    "yes_price": 0.0,
     "no_price": 1.0
   },
   {
@@ -57,12 +57,12 @@
     "product": "Celebrations Ultra Premium Collection",
     "strike": 1206.87,
     "title": "Will Ungraded Price of the Celebrations Ultra Premium Collection on Collectr be above $1206.87 on Nov 30, 2026?",
-    "status": "active",
-    "volume": 595.97,
+    "status": "finalized",
+    "volume": 859.97,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 0.04,
-    "no_price": 0.97
+    "yes_price": 0.0,
+    "no_price": 1.0
   },
   {
     "ticker": "KXPOKEMON-26NOVBLOWATPR-323.29",
@@ -70,11 +70,11 @@
     "product": "Blooming Waters Premium Collection",
     "strike": 323.29,
     "title": "Will Ungraded Price of the Blooming Waters Premium Collection on Collectr be above $323.29 on Nov 30, 2026?",
-    "status": "active",
+    "status": "closed",
     "volume": 425.67,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 0.05,
+    "yes_price": 1.0,
     "no_price": 1.0
   },
   {
@@ -83,11 +83,11 @@
     "product": "151 Ultra-Premium Collection",
     "strike": 832.19,
     "title": "Will Ungraded Price of the 151 Ultra-Premium Collection on Collectr be above $832.19 on Nov 30, 2026?",
-    "status": "active",
-    "volume": 1085.7,
+    "status": "finalized",
+    "volume": 1143.82,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 0.05,
+    "yes_price": 0.0,
     "no_price": 1.0
   },
   {
@@ -96,12 +96,12 @@
     "product": "Charizard ex",
     "strike": 300.78,
     "title": "Will Ungraded Price of the Charizard ex on Collectr be above $300.78 on Nov 30, 2026?",
-    "status": "active",
+    "status": "closed",
     "volume": 154.31,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 0.07,
-    "no_price": 0.99
+    "yes_price": 1.0,
+    "no_price": 1.0
   },
   {
     "ticker": "KXPOKEMON-26NOVMEGCHAXE579-25.63",
@@ -109,12 +109,12 @@
     "product": "Mega Charizard X ex",
     "strike": 25.63,
     "title": "Will Ungraded Price of the Mega Charizard X ex on Collectr be above $25.63 on Nov 30, 2026?",
-    "status": "active",
+    "status": "finalized",
     "volume": 241.96,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 0.12,
-    "no_price": 0.98
+    "yes_price": 0.0,
+    "no_price": 1.0
   },
   {
     "ticker": "KXPOKEMON-26NOVFIRPARIL-58.52",
@@ -122,11 +122,11 @@
     "product": "First Partner Illustration Collection (Series 1)",
     "strike": 58.52,
     "title": "Will Ungraded Price of the First Partner Illustration Collection (Series 1) on Collectr be above $58.52 on Nov 30, 2026?",
-    "status": "active",
+    "status": "closed",
     "volume": 100.0,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 0.05,
+    "yes_price": 1.0,
     "no_price": 1.0
   },
   {
@@ -135,12 +135,12 @@
     "product": "Ascended Heroes Elite Trainer Box",
     "strike": 124.75,
     "title": "Will Ungraded Price of the Ascended Heroes Elite Trainer Box on Collectr be above $124.75 on Nov 30, 2026?",
-    "status": "active",
+    "status": "finalized",
     "volume": 2146.81,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
     "yes_price": 1.0,
-    "no_price": 0.91
+    "no_price": 0.0
   },
   {
     "ticker": "KXPOKEMON-26NOVPERORDBO-173.16",
@@ -148,12 +148,12 @@
     "product": "Perfect Order Booster Box",
     "strike": 173.16,
     "title": "Will Ungraded Price of the Perfect Order Booster Box on Collectr be above $173.16 on Nov 30, 2026?",
-    "status": "active",
-    "volume": 1280.21,
+    "status": "finalized",
+    "volume": 1380.21,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 0.07,
-    "no_price": 0.98
+    "yes_price": 0.0,
+    "no_price": 1.0
   },
   {
     "ticker": "KXPOKEMON-26NOVPERORDPO-121.35",
@@ -161,11 +161,11 @@
     "product": "Perfect Order Pokemon Center Elite Trainer Box",
     "strike": 121.35,
     "title": "Will Ungraded Price of the Perfect Order Pokemon Center Elite Trainer Box on Collectr be above $121.35 on Nov 30, 2026?",
-    "status": "active",
+    "status": "finalized",
     "volume": 148.33,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 0.06,
+    "yes_price": 0.0,
     "no_price": 1.0
   },
   {
@@ -174,12 +174,12 @@
     "product": "Gengar (Cosmos Holo) (EB Games Exclusive)",
     "strike": 171.26,
     "title": "Will Ungraded Price of the Gengar (Cosmos Holo) (EB Games Exclusive) on Collectr be above $171.26 on Nov 30, 2026?",
-    "status": "active",
-    "volume": 462.94,
+    "status": "finalized",
+    "volume": 562.94,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 0.07,
-    "no_price": 0.98
+    "yes_price": 0.0,
+    "no_price": 1.0
   },
   {
     "ticker": "KXPOKEMON-26NOVSQU-22.76",
@@ -187,7 +187,7 @@
     "product": "Squirtle",
     "strike": 22.76,
     "title": "Will Ungraded Price of the Squirtle on Collectr be above $22.76 on Nov 30, 2026?",
-    "status": "active",
+    "status": "closed",
     "volume": 660.71,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
@@ -200,12 +200,12 @@
     "product": "Bulbasaur",
     "strike": 17.79,
     "title": "Will Ungraded Price of the Bulbasaur on Collectr be above $17.79 on Nov 30, 2026?",
-    "status": "active",
-    "volume": 1286.68,
+    "status": "finalized",
+    "volume": 1492.67,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 0.97,
-    "no_price": 0.08
+    "yes_price": 1.0,
+    "no_price": 0.0
   },
   {
     "ticker": "KXPOKEMON-26NOVCHA2FD-26.76",
@@ -213,11 +213,11 @@
     "product": "Charmander",
     "strike": 26.76,
     "title": "Will Ungraded Price of the Charmander on Collectr be above $26.76 on Nov 30, 2026?",
-    "status": "active",
+    "status": "finalized",
     "volume": 0.0,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 0.06,
+    "yes_price": 0.0,
     "no_price": 1.0
   },
   {
@@ -226,12 +226,12 @@
     "product": "Pikachu ex - 109 (30th Celebration)",
     "strike": 103.56,
     "title": "Will Ungraded Price of the Pikachu ex - 109 (30th Celebration) on Collectr be above $103.56 on Nov 30, 2026?",
-    "status": "active",
-    "volume": 135.61,
+    "status": "finalized",
+    "volume": 315.79,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 0.12,
-    "no_price": 0.98
+    "yes_price": 0.0,
+    "no_price": 1.0
   },
   {
     "ticker": "KXPOKEMON-26NOVMEWEXA13-32.69",
@@ -239,12 +239,12 @@
     "product": "Mewtwo ex",
     "strike": 32.69,
     "title": "Will Ungraded Price of the Mewtwo ex on Collectr be above $32.69 on Nov 30, 2026?",
-    "status": "active",
-    "volume": 114.6,
+    "status": "finalized",
+    "volume": 124.78,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 0.12,
-    "no_price": 0.98
+    "yes_price": 0.0,
+    "no_price": 1.0
   },
   {
     "ticker": "KXPOKEMON-26NOVCHA5D7-155.37",
@@ -252,11 +252,11 @@
     "product": "Charizard",
     "strike": 155.37,
     "title": "Will Ungraded Price of the Charizard on Collectr be above $155.37 on Nov 30, 2026?",
-    "status": "active",
-    "volume": 797.54,
+    "status": "closed",
+    "volume": 918.33,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 0.06,
+    "yes_price": 1.0,
     "no_price": 1.0
   },
   {
@@ -265,12 +265,12 @@
     "product": "Mew ex",
     "strike": 45.54,
     "title": "Will Ungraded Price of the Mew ex on Collectr be above $45.54 on Nov 30, 2026?",
-    "status": "active",
+    "status": "closed",
     "volume": 50.91,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 0.08,
-    "no_price": 0.99
+    "yes_price": 1.0,
+    "no_price": 1.0
   },
   {
     "ticker": "KXPOKEMON-26NOVMEW514-3529.24",
@@ -278,11 +278,11 @@
     "product": "Mew",
     "strike": 3529.24,
     "title": "Will Ungraded Price of the Mew on Collectr be above $3529.24 on Nov 30, 2026?",
-    "status": "active",
+    "status": "closed",
     "volume": 536.0,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 0.75,
+    "yes_price": 1.0,
     "no_price": 1.0
   },
   {
@@ -291,12 +291,12 @@
     "product": "Mew",
     "strike": 4678.5,
     "title": "Will Ungraded Price of the Mew on Collectr be above $4678.5 on Nov 30, 2026?",
-    "status": "active",
+    "status": "closed",
     "volume": 40.23,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 0.09,
-    "no_price": 0.99
+    "yes_price": 1.0,
+    "no_price": 1.0
   },
   {
     "ticker": "KXPOKEMON-26NOVMEW785-4152.8",
@@ -304,12 +304,12 @@
     "product": "Mew",
     "strike": 4152.8,
     "title": "Will Ungraded Price of the Mew on Collectr be above $4152.8 on Nov 30, 2026?",
-    "status": "active",
-    "volume": 1857.16,
+    "status": "closed",
+    "volume": 2775.7,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 0.79,
-    "no_price": 0.23
+    "yes_price": 1.0,
+    "no_price": 1.0
   },
   {
     "ticker": "KXPOKEMON-26NOV30TCELPO-274.94",
@@ -317,11 +317,11 @@
     "product": "30th Celebration Pokemon Center Elite Trainer Box",
     "strike": 274.94,
     "title": "Will Ungraded Price of the 30th Celebration Pokemon Center Elite Trainer Box on Collectr be above $274.94 on Nov 30, 2026?",
-    "status": "active",
-    "volume": 1239.37,
+    "status": "finalized",
+    "volume": 1619.98,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 0.06,
+    "yes_price": 0.0,
     "no_price": 1.0
   },
   {
