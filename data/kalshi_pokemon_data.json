@@ -70,11 +70,11 @@
     "product": "Blooming Waters Premium Collection",
     "strike": 323.29,
     "title": "Will Ungraded Price of the Blooming Waters Premium Collection on Collectr be above $323.29 on Nov 30, 2026?",
-    "status": "closed",
+    "status": "finalized",
     "volume": 425.67,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 1.0,
+    "yes_price": 0.0,
     "no_price": 1.0
   },
   {
@@ -96,11 +96,11 @@
     "product": "Charizard ex",
     "strike": 300.78,
     "title": "Will Ungraded Price of the Charizard ex on Collectr be above $300.78 on Nov 30, 2026?",
-    "status": "closed",
+    "status": "finalized",
     "volume": 154.31,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 1.0,
+    "yes_price": 0.0,
     "no_price": 1.0
   },
   {
@@ -122,11 +122,11 @@
     "product": "First Partner Illustration Collection (Series 1)",
     "strike": 58.52,
     "title": "Will Ungraded Price of the First Partner Illustration Collection (Series 1) on Collectr be above $58.52 on Nov 30, 2026?",
-    "status": "closed",
+    "status": "finalized",
     "volume": 100.0,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 1.0,
+    "yes_price": 0.0,
     "no_price": 1.0
   },
   {
@@ -187,11 +187,11 @@
     "product": "Squirtle",
     "strike": 22.76,
     "title": "Will Ungraded Price of the Squirtle on Collectr be above $22.76 on Nov 30, 2026?",
-    "status": "closed",
+    "status": "finalized",
     "volume": 660.71,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 1.0,
+    "yes_price": 0.0,
     "no_price": 1.0
   },
   {
@@ -252,11 +252,11 @@
     "product": "Charizard",
     "strike": 155.37,
     "title": "Will Ungraded Price of the Charizard on Collectr be above $155.37 on Nov 30, 2026?",
-    "status": "closed",
+    "status": "finalized",
     "volume": 918.33,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 1.0,
+    "yes_price": 0.0,
     "no_price": 1.0
   },
   {
@@ -265,11 +265,11 @@
     "product": "Mew ex",
     "strike": 45.54,
     "title": "Will Ungraded Price of the Mew ex on Collectr be above $45.54 on Nov 30, 2026?",
-    "status": "closed",
+    "status": "finalized",
     "volume": 50.91,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 1.0,
+    "yes_price": 0.0,
     "no_price": 1.0
   },
   {
@@ -278,11 +278,11 @@
     "product": "Mew",
     "strike": 3529.24,
     "title": "Will Ungraded Price of the Mew on Collectr be above $3529.24 on Nov 30, 2026?",
-    "status": "closed",
+    "status": "finalized",
     "volume": 536.0,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 1.0,
+    "yes_price": 0.0,
     "no_price": 1.0
   },
   {
@@ -291,11 +291,11 @@
     "product": "Mew",
     "strike": 4678.5,
     "title": "Will Ungraded Price of the Mew on Collectr be above $4678.5 on Nov 30, 2026?",
-    "status": "closed",
+    "status": "finalized",
     "volume": 40.23,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 1.0,
+    "yes_price": 0.0,
     "no_price": 1.0
   },
   {
@@ -304,11 +304,11 @@
     "product": "Mew",
     "strike": 4152.8,
     "title": "Will Ungraded Price of the Mew on Collectr be above $4152.8 on Nov 30, 2026?",
-    "status": "closed",
+    "status": "finalized",
     "volume": 2775.7,
     "open_time": "2026-11-03T03:01:00Z",
     "close_time": "2026-12-01T04:59:00Z",
-    "yes_price": 1.0,
+    "yes_price": 0.0,
     "no_price": 1.0
   },
   {
