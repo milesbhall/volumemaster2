@@ -9,8 +9,8 @@
     "volume": 942.12,
     "open_time": "2026-12-03T03:02:00Z",
     "close_time": "2027-01-01T04:59:00Z",
-    "yes_price": 0.96,
-    "no_price": 0.2
+    "yes_price": 0.98,
+    "no_price": 0.09
   },
   {
     "ticker": "KXPOKEMON-26DECASCHERPO-299.28",
@@ -22,8 +22,8 @@
     "volume": 2110.54,
     "open_time": "2026-12-03T03:02:00Z",
     "close_time": "2027-01-01T04:59:00Z",
-    "yes_price": 0.97,
-    "no_price": 0.07
+    "yes_price": 0.96,
+    "no_price": 0.05
   },
   {
     "ticker": "KXPOKEMON-26DECCELULTPR-1104.7",
@@ -32,11 +32,11 @@
     "strike": 1104.7,
     "title": "Will Ungraded Price of the Celebrations Ultra Premium Collection (Celebrations, Normal) on Collectr be above $1104.7 on Dec 31, 2026?",
     "status": "active",
-    "volume": 2287.32,
+    "volume": 2360.9,
     "open_time": "2026-12-03T03:02:00Z",
     "close_time": "2027-01-01T04:59:00Z",
-    "yes_price": 0.05,
-    "no_price": 0.99
+    "yes_price": 0.09,
+    "no_price": 0.97
   },
   {
     "ticker": "KXPOKEMON-26DECBLOWATPR-313.38",
@@ -48,8 +48,8 @@
     "volume": 1126.83,
     "open_time": "2026-12-03T03:01:00Z",
     "close_time": "2027-01-01T04:59:00Z",
-    "yes_price": 0.18,
-    "no_price": 0.98
+    "yes_price": 0.57,
+    "no_price": 1.0
   },
   {
     "ticker": "KXPOKEMON-26DEC151ULTCO-790.82",
@@ -61,8 +61,8 @@
     "volume": 543.45,
     "open_time": "2026-12-03T03:01:00Z",
     "close_time": "2027-01-01T04:59:00Z",
-    "yes_price": 0.82,
-    "no_price": 0.27
+    "yes_price": 0.89,
+    "no_price": 0.2
   },
   {
     "ticker": "KXPOKEMON-26DECCHAEX-291.99",
@@ -75,7 +75,7 @@
     "open_time": "2026-12-03T03:01:00Z",
     "close_time": "2027-01-01T04:59:00Z",
     "yes_price": 0.97,
-    "no_price": 0.13
+    "no_price": 0.11
   },
   {
     "ticker": "KXPOKEMON-26DECMEGCHAXE579-23.0",
@@ -84,11 +84,11 @@
     "strike": 23,
     "title": "Will Ungraded Price of the Mega Charizard X ex #023 (Mega Evolution Promos, Holofoil) on Collectr be above $23.0 on Dec 31, 2026?",
     "status": "active",
-    "volume": 3750.36,
+    "volume": 3797.97,
     "open_time": "2026-12-03T03:01:00Z",
     "close_time": "2027-01-01T04:59:00Z",
-    "yes_price": 0.22,
-    "no_price": 0.86
+    "yes_price": 0.07,
+    "no_price": 1.0
   },
   {
     "ticker": "KXPOKEMON-26DECFIRPARIL-52.34",
@@ -100,7 +100,7 @@
     "volume": 413.8,
     "open_time": "2026-12-03T03:01:00Z",
     "close_time": "2027-01-01T04:59:00Z",
-    "yes_price": 0.16,
+    "yes_price": 0.07,
     "no_price": 1.0
   },
   {
@@ -114,7 +114,7 @@
     "open_time": "2026-12-03T03:01:00Z",
     "close_time": "2027-01-01T04:59:00Z",
     "yes_price": 1.0,
-    "no_price": 0.13
+    "no_price": 0.11
   },
   {
     "ticker": "KXPOKEMON-26DECPERORDBO-167.97",
@@ -123,11 +123,11 @@
     "strike": 167.97,
     "title": "Will Ungraded Price of the Perfect Order Booster Box (Perfect Order, Normal) on Collectr be above $167.97 on Dec 31, 2026?",
     "status": "active",
-    "volume": 1689.79,
+    "volume": 1789.79,
     "open_time": "2026-12-03T03:01:00Z",
     "close_time": "2027-01-01T04:59:00Z",
-    "yes_price": 0.87,
-    "no_price": 0.21
+    "yes_price": 0.96,
+    "no_price": 0.09
   },
   {
     "ticker": "KXPOKEMON-26DECPERORDPO-109.87",
@@ -136,11 +136,11 @@
     "strike": 109.87,
     "title": "Will Ungraded Price of the Perfect Order Pokemon Center Elite Trainer Box (Perfect Order, Normal) on Collectr be above $109.87 on Dec 31, 2026?",
     "status": "active",
-    "volume": 748.33,
+    "volume": 878.33,
     "open_time": "2026-12-03T03:01:00Z",
     "close_time": "2027-01-01T04:59:00Z",
-    "yes_price": 0.16,
-    "no_price": 0.89
+    "yes_price": 0.06,
+    "no_price": 1.0
   },
   {
     "ticker": "KXPOKEMON-26DECGENCOSHO-164.67",
@@ -149,11 +149,11 @@
     "strike": 164.67,
     "title": "Will Ungraded Price of the Gengar (Cosmos Holo) (EB Games Exclusive) #050/088 (Miscellaneous Cards & Products, Holofoil) on Collectr be above $164.67 on Dec 31, 2026?",
     "status": "active",
-    "volume": 1860.03,
+    "volume": 2074.03,
     "open_time": "2026-12-03T03:01:00Z",
     "close_time": "2027-01-01T04:59:00Z",
-    "yes_price": 0.15,
-    "no_price": 0.93
+    "yes_price": 0.07,
+    "no_price": 1.0
   },
   {
     "ticker": "KXPOKEMON-26DECSQU-20.48",
@@ -162,7 +162,7 @@
     "strike": 20.48,
     "title": "Will Ungraded Price of the Squirtle #039 (Mega Evolution Promos, Holofoil) on Collectr be above $20.48 on Dec 31, 2026?",
     "status": "active",
-    "volume": 1470.84,
+    "volume": 1496.3,
     "open_time": "2026-12-03T03:01:00Z",
     "close_time": "2027-01-01T04:59:00Z",
     "yes_price": 0.98,
@@ -188,10 +188,10 @@
     "strike": 21.58,
     "title": "Will Ungraded Price of the Charmander #038 (Mega Evolution Promos, Holofoil) on Collectr be above $21.58 on Dec 31, 2026?",
     "status": "active",
-    "volume": 873.53,
+    "volume": 876.73,
     "open_time": "2026-12-03T03:01:00Z",
     "close_time": "2027-01-01T04:59:00Z",
-    "yes_price": 0.85,
+    "yes_price": 0.89,
     "no_price": 0.29
   },
   {
@@ -201,11 +201,11 @@
     "strike": 24.48,
     "title": "Will Ungraded Price of the Pikachu ex - 109 (30th Celebration) #109 (Mega Evolution Promos, Holofoil) on Collectr be above $24.48 on Dec 31, 2026?",
     "status": "active",
-    "volume": 1976.83,
+    "volume": 1984.83,
     "open_time": "2026-12-03T03:01:00Z",
     "close_time": "2027-01-01T04:59:00Z",
-    "yes_price": 0.14,
-    "no_price": 0.87
+    "yes_price": 0.13,
+    "no_price": 0.94
   },
   {
     "ticker": "KXPOKEMON-26DECMEWEXA13-23.42",
@@ -217,8 +217,8 @@
     "volume": 1816.39,
     "open_time": "2026-12-03T03:01:00Z",
     "close_time": "2027-01-01T04:59:00Z",
-    "yes_price": 0.02,
-    "no_price": 1.0
+    "yes_price": 0.16,
+    "no_price": 0.94
   },
   {
     "ticker": "KXPOKEMON-26DECCHA5D7-136.21",
@@ -243,7 +243,7 @@
     "volume": 1754.6,
     "open_time": "2026-12-03T03:01:00Z",
     "close_time": "2027-01-01T04:59:00Z",
-    "yes_price": 0.02,
+    "yes_price": 0.07,
     "no_price": 1.0
   },
   {
@@ -256,7 +256,7 @@
     "volume": 1355.65,
     "open_time": "2026-12-03T03:01:00Z",
     "close_time": "2027-01-01T04:59:00Z",
-    "yes_price": 0.11,
+    "yes_price": 0.1,
     "no_price": 1.0
   },
   {
@@ -266,11 +266,11 @@
     "strike": 32.25,
     "title": "Will Ungraded Price of the Mew ex #158/128 (30th Celebration, Holofoil) on Collectr be above $32.25 on Dec 31, 2026?",
     "status": "active",
-    "volume": 1825.7,
+    "volume": 1831.64,
     "open_time": "2026-12-03T03:01:00Z",
     "close_time": "2027-01-01T04:59:00Z",
-    "yes_price": 0.64,
-    "no_price": 0.97
+    "yes_price": 0.73,
+    "no_price": 0.91
   },
   {
     "ticker": "KXPOKEMON-26DECMEW785-4121.87",
@@ -295,8 +295,8 @@
     "volume": 1375.33,
     "open_time": "2026-12-03T03:01:00Z",
     "close_time": "2027-01-01T04:59:00Z",
-    "yes_price": 0.97,
-    "no_price": 0.15
+    "yes_price": 0.98,
+    "no_price": 0.07
   },
   {
     "ticker": "KXPOKEMON-26DECMEGRAYEX448-211.33",
@@ -308,7 +308,7 @@
     "volume": 227.28,
     "open_time": "2026-12-03T03:01:00Z",
     "close_time": "2027-01-01T04:59:00Z",
-    "yes_price": 0.02,
+    "yes_price": 0.05,
     "no_price": 1.0
   },
   {
@@ -321,7 +321,7 @@
     "volume": 1179.13,
     "open_time": "2026-12-03T03:01:00Z",
     "close_time": "2027-01-01T04:59:00Z",
-    "yes_price": 0.03,
+    "yes_price": 0.05,
     "no_price": 0.99
   },
   {
